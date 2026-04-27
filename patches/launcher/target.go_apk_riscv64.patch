@@ -1,5 +1,5 @@
 diff --git a/pkg/packaging/target.go b/pkg/packaging/target.go
-index bb9dfdad..fd5df1bf 100644
+index bb9dfda..fd5df1b 100644
 --- a/pkg/packaging/target.go
 +++ b/pkg/packaging/target.go
 @@ -48,15 +48,17 @@ const (
