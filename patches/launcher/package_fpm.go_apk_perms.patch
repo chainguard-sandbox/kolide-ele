@@ -1,5 +1,5 @@
 diff --git a/pkg/packagekit/package_fpm.go b/pkg/packagekit/package_fpm.go
-index 346dc437..7988cfcb 100644
+index c414b13..4277975 100644
 --- a/pkg/packagekit/package_fpm.go
 +++ b/pkg/packagekit/package_fpm.go
 @@ -19,6 +19,7 @@ import (
@@ -37,7 +37,7 @@ index 346dc437..7988cfcb 100644
  	outputPathDir, err := os.MkdirTemp("", "packaging-fpm-output")
  	if err != nil {
  		return fmt.Errorf("making TempDir: %w", err)
-@@ -136,6 +150,23 @@ func PackageFPM(ctx context.Context, w io.Writer, po *PackageOptions, fpmOpts ..
+@@ -140,6 +154,23 @@ func PackageFPM(ctx context.Context, w io.Writer, po *PackageOptions, fpmOpts ..
  		mountSuffix = ":Z"
  	}
  

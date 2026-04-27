@@ -1,5 +1,5 @@
 diff --git a/pkg/make/builder.go b/pkg/make/builder.go
-index ffac2942..b1bc5d3f 100644
+index d12e600..55baa05 100644
 --- a/pkg/make/builder.go
 +++ b/pkg/make/builder.go
 @@ -218,9 +218,12 @@ func (b *Builder) goVersionCompatible(logger log.Logger) error {
